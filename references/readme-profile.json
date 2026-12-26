@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 208｜Blue-pink Modernist Abstract Cluster: keeps only two to four visual memories of a photo and rebuilds them as one compact modernist abstract cluster — organic geometric shapes, flat colour blocks and silhouettes held together by a few black repeated lines, hatching, dot patterns or local textures, soft forms set against rational lines, with no realistic shading or volume. The palette is fixed and strict: warm white, off-white or bone paper, bright blue and high-key pink as the main pair, red only as a tiny spark, black for outlines and line texture, in clearly unequal amounts. The cluster stays small, off-centre or cropped, in wide negative space with a few small, light words. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-208 or asks for modernist abstract, blue-and-pink limited-palette or experimental graphic posters from a photo.",
-  "short_description": "蓝粉现代主义抽象：把照片提炼成一小团抽象色块和黑色线纹，蓝粉为主，红色一点，大片留白",
+  "short_description": "蓝粉小色块·正负形重构·画展请柬：把照片提炼成一小团抽象色块和黑色线纹，蓝粉为主，红色一点，大片留白",
   "zh-CN": {
-    "name": "蓝粉现代主义抽象",
+    "name": "蓝粉小色块·正负形重构·画展请柬",
+    "old_name": "蓝粉现代主义抽象",
+    "open": "指尖蹭过微涩的米白纸，纸面只轻印着两三块鲜蓝和浅粉，边角点一粒小红圆，几行细字散在四周。",
+    "points": [
+      {
+        "title": "纸底空着也能当白云",
+        "text": "牵手走海堤那张，蓝山后添出原图没有的大粉圆，和浅蓝云叠在一起。云的右半截没上色，在粉圆左边咬出云形缺口，一笔白都没涂，空着的纸底直接就当了画里的白云。",
+        "sample": "sample-07.png"
+      },
+      {
+        "title": "全街省笔就路牌最较真",
+        "text": "富士山樱花街景那张，房子省成蓝顶粉块，马路缩成一根斜蓝条，黑杆上的禁超车和「50」却照原样画得清清楚楚。整条街都在省笔，偏这对红圈路牌还在认真管交通，反倒有点滑稽。",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "按三步控场：第一步做减法，杂物全删，只留两到四个记忆点；第二步锁色板，米白底配蓝粉、一点红和黑线，几样颜色别均分；最后把图形拢成小小一簇，把四周大片空出来。",
+    "trick_prompt": "米白纸底现代主义平面海报，只提炼两到四个扁平色块与剪影，聚成小簇并留大片负空间；限定鲜蓝与浅粉主色，极小面积红点睛，配少量黑线与细字短句。",
+    "when": "海边的灯塔和帆船、远山前牵手的背影、水面浮着的橙子，或者带醒目路标的街角风景。",
     "tagline": "把照片提炼成一小团蓝粉色块和黑色线纹组成的现代主义抽象图形。",
     "look": "照片只保留 2 到 4 个视觉记忆点，变成一小团紧凑的抽象图形：有机几何形、平面色块和剪影，加少量黑色重复线条、排线、点阵或局部纹理做骨架，让柔软的形状和理性的线条形成对比，不用写实明暗和体积。颜色是固定的限定色：暖白、米白或骨白纸底，鲜亮的蓝和高明度的粉为主，红色只占极小一点，黑色负责轮廓和纹理，各色面积主次分明。图形团偏小，可以偏心、悬置或贴边，四周大片留白，配几处细小的字词。",
     "traits": ["抽象图形团", "蓝粉主色", "红色跳点", "黑色线性纹理", "大片留白"],
