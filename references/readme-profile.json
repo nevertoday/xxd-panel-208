@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 208｜Blue-pink Modernist Abstract Cluster: keeps only two to four visual memories of a photo and rebuilds them as one compact modernist abstract cluster — organic geometric shapes, flat colour blocks and silhouettes held together by a few black repeated lines, hatching, dot patterns or local textures, soft forms set against rational lines, with no realistic shading or volume. The palette is fixed and strict: warm white, off-white or bone paper, bright blue and high-key pink as the main pair, red only as a tiny spark, black for outlines and line texture, in clearly unequal amounts. The cluster stays small, off-centre or cropped, in wide negative space with a few small, light words. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-208 or asks for modernist abstract, blue-and-pink limited-palette or experimental graphic posters from a photo.",
+  "skill_description": "XXD Panel 208｜Blue-Pink Shapes: keeps only two to four visual memories of a photo and rebuilds them as one compact modernist abstract cluster — organic geometric shapes, flat colour blocks and silhouettes held together by a few black repeated lines, hatching, dot patterns or local textures, soft forms set against rational lines, with no realistic shading or volume. The palette is fixed and strict: warm white, off-white or bone paper, bright blue and high-key pink as the main pair, red only as a tiny spark, black for outlines and line texture, in clearly unequal amounts. The cluster stays small, off-centre or cropped, in wide negative space with a few small, light words. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-208 or asks for modernist abstract, blue-and-pink limited-palette or experimental graphic posters from a photo.",
   "short_description": "蓝粉小色块·正负形重构·画展请柬：把照片提炼成一小团抽象色块和黑色线纹，蓝粉为主，红色一点，大片留白",
   "zh-CN": {
     "name": "蓝粉小色块·正负形重构·画展请柬",
@@ -35,7 +35,24 @@
     ]
   },
   "en": {
-    "name": "Blue-pink Modernist Abstract Cluster",
+    "name": "Blue-Pink Shapes · Figure-Ground Play · Exhibition Invitation",
+    "old_name": "Blue-pink Modernist Abstract Cluster",
+    "open": "A fingertip brushes slightly rough, warm ivory paper. Two or three blocks of bright blue and pale pink are lightly printed on the paper, with a tiny red dot at the corner and a few lines of fine type scattered around.",
+    "points": [
+      {
+        "title": "Blank paper becomes a white cloud",
+        "text": "In the scene of two people walking hand in hand along the seawall, a large pink circle, absent from the original, has been added behind the blue mountain, overlapping a pale blue cloud. The cloud's right half is left uncoloured, forming a cloud-shaped notch in the circle's left edge; no white paint is used, and the bare paper becomes a white cloud in the picture.",
+        "sample": "sample-07.png"
+      },
+      {
+        "title": "The whole street is pared back, except the signs",
+        "text": "In the Mount Fuji and cherry blossom street scene, the buildings shrink to blue roofs and pink blocks, and the road to a slanted blue strip. Yet the no-overtaking sign and “50” on the black post are drawn clearly, just as they appear. The whole street is pared back, but those red-ringed signs still look as if they're taking their job seriously, which makes them a little funny.",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "Build the composition in three steps. First, subtract: remove the clutter and keep only two to four memorable details. Next, lock the palette: warm white with blue and pink, a touch of red, and black lines; don't give every colour equal space. Finally, gather the shapes into a small cluster and leave a broad sweep of space around them.",
+    "trick_prompt": "Modernist graphic poster on warm white paper, with only two to four flat colour shapes and silhouettes, gathered into a small cluster with broad negative space; limited palette of bright blue and pale pink, a tiny red accent, a few black lines, and a short line of fine type.",
+    "when": "A lighthouse and sailboat by the sea, a hand-holding pair seen from behind in front of distant mountains, oranges floating on the water, or a street corner with a striking road sign.",
     "tagline": "Distils a photo into a small modernist abstract cluster of blue and pink blocks with black line textures.",
     "look": "Only two to four visual memories of your photo are kept and turned into one compact abstract cluster: organic geometric shapes, flat colour blocks and silhouettes, held together by a few black repeated lines, hatching, dot patterns or patches of texture, so soft shapes play against rational lines, with no realistic shading or volume. The colours are a fixed, limited set: warm white, off-white or bone paper, bright blue and high-key pink as the main pair, red only as a tiny spark, and black for outlines and texture, with clearly unequal amounts of each. The cluster stays small and may sit off-centre, float or touch an edge, with wide whitespace around it and a few small words.",
     "traits": ["Abstract cluster", "Blue and pink", "Red spark", "Black line texture", "Wide whitespace"],
@@ -51,10 +68,27 @@
     ]
   },
   "ja": {
-    "name": "青とピンクのモダニズム抽象",
-    "tagline": "写真を、青とピンクの色面と黒い線の質感でできた小さなモダニズムの抽象図形にまとめます。",
+    "name": "青とピンクの色面・図地反転・絵画展の招待状",
+    "old_name": "青とピンクのモダニズム抽象",
+    "open": "指先でなぞると少しざらつく、生成り色の紙。鮮やかな青と淡いピンクの色面が2、3個だけそっと刷られ、隅には小さな赤い丸、細い文字が数行、周りに散っています。",
+    "points": [
+      {
+        "title": "紙の余白が白い雲に",
+        "text": "手をつないで海辺を歩く絵では、青い山の後ろに、元の写真にはない大きなピンクの円が加わり、淡い青の雲と重なっています。淡い青の雲は右半分に色がなく、ピンクの円の左側に雲形の欠けをつくっています。白をひと筆も塗らず、紙の色をそのまま絵の白い雲にしています。",
+        "sample": "sample-07.png"
+      },
+      {
+        "title": "街じゅう省略、標識だけ細かく",
+        "text": "富士山と桜の街並みの絵では、家は青い屋根とピンクの色面に、道路は斜めの青い線に省略されています。黒いポールの追い越し禁止の標識と「50」だけは、元の写真のままくっきり描かれています。街並み全体は省略しているのに、この赤い縁の標識2枚だけは妙にきちんと描かれていて、どこかユーモラスです。",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "3つの手順で画面を整えます。まず引き算をして、雑多なものを消し、記憶に残る要素を2〜4個だけ残します。次に色を絞り、生成り色の地に青とピンク、ほんの少しの赤と黒い線を合わせ、色の面積に差をつけます。最後に図形を小さなひとかたまりに寄せ、周りに広い余白を取ります。",
+    "trick_prompt": "生成り色の紙を背景にしたモダンな平面ポスター。フラットな色面とシルエットを2〜4個だけ抽出し、小さなひとかたまりにまとめて、広いネガティブスペースを残す。鮮やかな青と淡いピンクを主色に絞り、ごく小さな赤をアクセントに、少量の黒い線と細い文字の短いフレーズを添える。",
+    "when": "海辺の灯台と帆船、遠い山を前に手をつないで歩く後ろ姿、水面に浮かぶオレンジ、目立つ道路標識のある街角の風景に。",
+    "tagline": "写真を、青とピンクの色面と黒い線の模様でつくる、小さなモダニズムの抽象図形にまとめます。",
     "look": "写真から視覚的な記憶を二から四つだけ残し、ひとまとまりの小さな抽象図形にします。有機的な幾何学形、平らな色面、シルエットを、少しの黒い反復線、ハッチング、点の模様、部分的な質感が骨組みとしてまとめ、柔らかな形と理性的な線を対比させます。写実的な陰影やボリュームは使いません。色は決まった限定色で、温かな白、生成り、骨のような白の紙地に、鮮やかな青と明るいピンクが主役、赤はごく小さな一点だけ、黒が輪郭と質感を担い、それぞれの面積にははっきりした主従があります。図形のまとまりは小さく、中心から外したり、浮かせたり、端に寄せたりでき、周りに大きな余白をとって、小さな言葉を数か所添えます。",
-    "traits": ["抽象図形のまとまり", "青とピンク", "赤の一点", "黒い線の質感", "広い余白"],
+    "traits": ["抽象図形のかたまり", "青とピンクが主役", "赤のアクセント", "黒い線のテクスチャ", "広い余白"],
     "good": [
       "形やリズムがはっきりした写真：鉢植えの花、建物の群れ、波、踊る人",
       "いくつかの形に抽象化できるシンプルな場面：窓とバルコニー、海と船、一羽の鳥",
@@ -67,10 +101,27 @@
     ]
   },
   "ko": {
-    "name": "파랑 분홍 모더니즘 추상",
-    "tagline": "사진을 파랑과 분홍 색면, 검은 선 질감으로 된 작은 모더니즘 추상 그래픽으로 정리합니다.",
+    "name": "작은 파랑 분홍 색면 · 도형과 바탕 재구성 · 전시 초대장",
+    "old_name": "파랑 분홍 모더니즘 추상",
+    "open": "손끝이 살짝 까슬한 미색 종이를 스쳐요. 종이에는 선명한 파랑과 연한 분홍 면 두세 개만 옅게 찍혀 있고, 모서리에는 작은 빨간 점 하나, 주변에는 가는 글씨 몇 줄이 흩어져 있어요.",
+    "points": [
+      {
+        "title": "빈 종이도 흰 구름이 돼요",
+        "text": "손잡고 방파제를 걷는 그림에는 원본 사진에 없던 커다란 분홍 원이 파란 산 뒤에 더해지고, 연한 파란 구름과 겹쳐 있어요. 구름 오른쪽 절반은 색을 칠하지 않아 분홍 원 왼쪽에 구름 모양의 빈틈을 내요. 흰색을 한 획도 칠하지 않고 종이 바탕을 그대로 그림 속 흰 구름으로 써요.",
+        "sample": "sample-07.png"
+      },
+      {
+        "title": "거리 전체는 간략하게, 표지판만 꼼꼼하게",
+        "text": "후지산과 벚꽃 거리 그림에서는 집을 파란 지붕과 분홍색 면으로 줄이고, 도로는 비스듬한 파란 선 하나로 나타내요. 그런데 검은 기둥에 달린 추월 금지 표지와 '50'은 원래 모습 그대로 또렷하게 그렸어요. 거리 전체는 간략하게 그리면서 빨간 원 안의 표지판 한 쌍만 교통 규칙을 꼼꼼히 챙기니, 오히려 조금 우스워 보여요.",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "세 단계로 화면을 정리해요. 첫째, 잡동사니는 모두 덜어내고 기억에 남을 요소 두 개에서 네 개만 남겨요. 둘째, 미색 바탕에 파랑과 분홍, 아주 조금의 빨강, 검은 선을 쓰는 색상 팔레트를 정해요. 색마다 차지하는 면적을 똑같이 맞추지 않아요. 마지막으로 도형을 작은 무리로 모으고 주변은 넓게 비워 둬요.",
+    "trick_prompt": "미색 종이 바탕의 모더니즘 평면 포스터. 두 개에서 네 개의 평면 색면과 실루엣만 추려 작은 무리로 모으고, 넓은 네거티브 스페이스를 남기기. 선명한 파랑과 연한 분홍을 주조색으로 제한하고, 아주 작은 빨간 점으로 포인트를 주며, 검은 선과 가는 글씨의 짧은 문구를 조금 더하기.",
+    "when": "바닷가의 등대와 범선, 먼 산을 배경으로 손잡고 걷는 뒷모습, 수면에 떠 있는 오렌지, 또는 눈에 띄는 도로 표지가 있는 거리 풍경에 잘 어울려요.",
+    "tagline": "사진을 파랑과 분홍 색면, 검은 선 무늬로 이뤄진 작은 모더니즘 추상 그래픽으로 압축해요.",
     "look": "사진에서 시각적 기억 두 개에서 네 개만 남겨 작고 촘촘한 추상 그래픽 하나로 만듭니다. 유기적 기하 형태, 평면 색면, 실루엣을 약간의 검은 반복선, 해칭, 점무늬, 부분 질감이 뼈대처럼 묶어 부드러운 형태와 이성적인 선이 맞서게 하며, 사실적인 명암이나 부피는 쓰지 않습니다. 색은 정해진 제한 색으로 따뜻한 흰색, 미색, 골백색 종이 바탕에 선명한 파랑과 밝은 분홍이 중심이고, 빨강은 아주 작은 한 점, 검정은 윤곽과 질감을 맡으며, 색마다 면적의 주종이 분명합니다. 그래픽 무리는 작게, 중심에서 비켜나거나 떠 있거나 가장자리에 붙을 수 있고, 둘레에 넓은 여백과 작은 글자 몇 개를 둡니다.",
-    "traits": ["추상 그래픽 무리", "파랑과 분홍", "빨강 한 점", "검은 선 질감", "넓은 여백"],
+    "traits": ["작은 추상 그래픽 덩어리", "파랑과 분홍이 주조색인 구성", "빨간 점 포인트", "검은 선 패턴", "넓은 여백"],
     "good": [
       "형태나 리듬이 뚜렷한 사진: 화분의 꽃, 건물 무리, 파도, 춤추는 사람",
       "몇 개의 형태로 추상화할 수 있는 단순한 장면: 창과 발코니, 바다와 배, 새 한 마리",
@@ -83,10 +134,27 @@
     ]
   },
   "ar": {
-    "name": "تكوين تجريدي حداثي بالأزرق والوردي",
-    "tagline": "يختزل الصورة في تكوين تجريدي حداثي صغير من كتل زرقاء ووردية وملامس خطية سوداء.",
+    "name": "كتل صغيرة زرقاء ووردية · عكس الشكل والأرضية · دعوة معرض",
+    "old_name": "تكوين تجريدي حداثي بالأزرق والوردي",
+    "open": "تمرّ أطراف الأصابع على ورق عاجي خشن قليلاً؛ لا يحمل سطحه سوى كتلتين أو ثلاث كتل مسطّحة باللونين الأزرق الزاهي والوردي الفاتح، ونقطة حمراء صغيرة عند زاوية، وحروف دقيقة متناثرة حولها.",
+    "points": [
+      {
+        "title": "الورق الفارغ يصير غيمة بيضاء",
+        "text": "في الصورة التي يظهر فيها شخصان يمشيان متشابكي اليدين على حاجز البحر، أضيفت دائرة وردية كبيرة لم تكن في الصورة الأصلية، وتداخلت مع غيمة زرقاء فاتحة. نصف الغيمة الأيمن بلا لون، وقد صنع عند يسار الدائرة الوردية تجويفاً على شكل غيمة؛ لم تُرسم فيه أي بقعة بيضاء، فالورق الفارغ نفسه صار غيمة بيضاء في الرسم.",
+        "sample": "sample-07.png"
+      },
+      {
+        "title": "الشارع يختصر كل شيء إلا اللافتتين",
+        "text": "في صورة شارع أزهار الكرز عند جبل فوجي، اختُزلت البيوت إلى أسطح زرقاء وكتل وردية، والطريق إلى شريط أزرق مائل، بينما رُسمت لافتة منع التجاوز ولافتة تحديد السرعة «50» بوضوح على العمود الأسود. الشارع كله يقتصد في التفاصيل، لكن هاتين اللافتتين داخل الدائرتين الحمراوين ما زالتا تنظّمان المرور بجدية؛ وهذا ما يجعل المشهد طريفاً.",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "تُضبط ملامح المشهد عبر ثلاث خطوات: أولاً، تُحذف الزوائد ولا يُترك إلا عنصران إلى أربعة عناصر يسهل تذكّرها. ثانياً، تُثبّت لوحة الألوان: خلفية عاجية مع الأزرق والوردي ولمسة حمراء وخطوط سوداء؛ ولا تُوزّع الألوان بالتساوي. أخيراً، تُجمع الأشكال في عنقود صغير وتُترك حوله مساحة واسعة فارغة.",
+    "trick_prompt": "ملصق غرافيكي حداثي على خلفية ورقية عاجية، لا يضم إلا عنصرين إلى أربعة عناصر، من كتل لونية مسطّحة وصور ظلية، مجتمعة في عنقود صغير مع مساحة سلبية واسعة حولها؛ ألوان رئيسية زرقاء زاهية ووردية فاتحة، نقطة حمراء صغيرة جداً للتأكيد، مع قليل من الخطوط السوداء وعبارات قصيرة بحروف رفيعة.",
+    "when": "يناسب منارة ومراكب شراعية عند البحر، أو شخصين يُرى ظهراهما وهما يسيران متشابكي اليدين أمام جبال بعيدة، أو برتقالاً يطفو على سطح الماء، أو مشهد زاوية شارع فيه لافتة طريق بارزة.",
+    "tagline": "يحوّل الصورة إلى شكل تجريدي حداثي صغير، مؤلّف من كتل زرقاء ووردية وخطوط سوداء، مع نقطة حمراء بارزة.",
     "look": "لا يبقى من صورتك إلا ذكرتان إلى أربع ذكريات بصرية، تتحول إلى تكوين تجريدي واحد متماسك: أشكال هندسية عضوية وكتل لونية مسطحة وظلال، تشدها بضعة خطوط سوداء متكررة أو تظليل خطي أو أنماط نقطية أو بقع ملمس، فتتحاور الأشكال اللينة مع الخطوط المنضبطة، من دون تظليل واقعي أو حجم. الألوان مجموعة ثابتة محدودة: ورق أبيض دافئ أو كريمي أو عظمي، وأزرق ساطع ووردي فاتح زوجاً رئيسياً، والأحمر شرارة صغيرة جداً فقط، والأسود للحدود والملمس، بمساحات غير متساوية بوضوح. يبقى التكوين صغيراً، وقد يبتعد عن المركز أو يطفو أو يلامس حافة، مع فراغ واسع حوله وكلمات صغيرة قليلة.",
-    "traits": ["تكوين تجريدي", "أزرق ووردي", "شرارة حمراء", "ملمس خطي أسود", "فراغ واسع"],
+    "traits": ["عنقود من الأشكال التجريدية", "الأزرق والوردي لونان أساسيان", "نقطة حمراء بارزة", "خطوط سوداء تشكّل نسيجاً خطياً", "مساحة واسعة فارغة"],
     "good": [
       "صور ذات أشكال أو إيقاع قوي: أصيص زهور، مجموعة مبانٍ، أمواج، شخص يرقص",
       "مشاهد بسيطة تُختزل في بضعة أشكال: نافذة وشرفة، بحر وقارب، طائر",

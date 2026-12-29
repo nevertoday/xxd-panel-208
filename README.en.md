@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 208｜Blue-pink Modernist Abstract Cluster
+# XXD Panel 208｜Blue-Pink Shapes · Figure-Ground Play · Exhibition Invitation
 
 **Distils a photo into a small modernist abstract cluster of blue and pink blocks with black line textures.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+A fingertip brushes slightly rough, warm ivory paper. Two or three blocks of bright blue and pale pink are lightly printed on the paper, with a tiny red dot at the corner and a few lines of fine type scattered around.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-07.png" alt="Blank paper becomes a white cloud"><br><strong>Blank paper becomes a white cloud</strong><br>In the scene of two people walking hand in hand along the seawall, a large pink circle, absent from the original, has been added behind the blue mountain, overlapping a pale blue cloud. The cloud's right half is left uncoloured, forming a cloud-shaped notch in the circle's left edge; no white paint is used, and the bare paper becomes a white cloud in the picture.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-09.png" alt="The whole street is pared back, except the signs"><br><strong>The whole street is pared back, except the signs</strong><br>In the Mount Fuji and cherry blossom street scene, the buildings shrink to blue roofs and pink blocks, and the road to a slanted blue strip. Yet the no-overtaking sign and “50” on the black post are drawn clearly, just as they appear. The whole street is pared back, but those red-ringed signs still look as if they're taking their job seriously, which makes them a little funny.</td>
+  </tr>
+</table>
+
+**Steal this trick:** Build the composition in three steps. First, subtract: remove the clutter and keep only two to four memorable details. Next, lock the palette: warm white with blue and pink, a touch of red, and black lines; don't give every colour equal space. Finally, gather the shapes into a small cluster and leave a broad sweep of space around them.
+
+Copy this line:
+
+> Modernist graphic poster on warm white paper, with only two to four flat colour shapes and silhouettes, gathered into a small cluster with broad negative space; limited palette of bright blue and pale pink, a tiny red accent, a few black lines, and a short line of fine type.
+
+**When to use it:** A lighthouse and sailboat by the sea, a hand-holding pair seen from behind in front of distant mountains, oranges floating on the water, or a street corner with a striking road sign.
+
+**Formerly:** Blue-pink Modernist Abstract Cluster<br>**Keywords:** Abstract cluster · Blue and pink · Red spark · Black line texture · Wide whitespace
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 208 prompt.
 
-- **What it looks like:** Only two to four visual memories of your photo are kept and turned into one compact abstract cluster: organic geometric shapes, flat colour blocks and silhouettes, held together by a few black repeated lines, hatching, dot patterns or patches of texture, so soft shapes play against rational lines, with no realistic shading or volume. The colours are a fixed, limited set: warm white, off-white or bone paper, bright blue and high-key pink as the main pair, red only as a tiny spark, and black for outlines and texture, with clearly unequal amounts of each. The cluster stays small and may sit off-centre, float or touch an edge, with wide whitespace around it and a few small words.
-- **Keywords:** Abstract cluster · Blue and pink · Red spark · Black line texture · Wide whitespace
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 
